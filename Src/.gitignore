@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / dados grandes
+Logs/
+resultados/
+dados_brutos/
+dados_processados/
+graficos/
+notebooks/.ipynb_checkpoints/
+
+# Configs / secrets
+config.json
+*.secret
+*.env
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / distribution
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,39 @@
+{
+  "MT5": {
+    "PATH": "C:\\Program Files\\Zero Financial MT5 Terminal\\terminal64.exe",
+    "LOGIN": 135048274,
+    "SERVER": "ZeroMarkets-1"
+  },
+  "ativo": "EURUSD",
+  "timeframe": 30,
+  "MODE": "live",
+
+  "RISK_PCT": 0.012,
+  "LOT_MIN": 0.01,
+  "LOT_MAX": 0.03,
+  "MAGIC_NUMBER": 234567,
+
+  "TELEGRAM": {
+    "TOKEN": "8444062485:AAHdNFqwDuB80l-yNm38wiIVTwfNTbDxRrg",
+    "CHAT_ID": "7938822478"
+  },
+
+  "param_robustos": {
+    "ema_curta": 9,
+    "ema_longa": 21,
+    "ema_macro": 100,
+
+    "rsi_periodo": 8,
+    "rsi_lim_compra": 55,
+    "rsi_lim_venda": 45,
+
+    "atr_periodo": 10,
+    "atr_min_pct": 0.20,
+
+    "rompimento_lookback": 3,
+
+    "sl_atr": 1.5,
+    "tp_atr": 3.0,
+    "trailing_atr": 1.0
+  }
+}

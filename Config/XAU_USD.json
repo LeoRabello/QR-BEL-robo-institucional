@@ -1,0 +1,41 @@
+{
+  "MT5": {
+    "PATH": "C:\\Program Files\\Zero Financial MT5 Terminal\\terminal64.exe",
+    "LOGIN": 135048274,
+    "SERVER": "ZeroMarkets-1"
+  },
+
+  "ROBO": {
+    "ativo": "XAUUSD",
+    "timeframe": 30,
+    "MODE": "live",
+    "MAGIC_NUMBER": 234567,
+
+    "RISK_PCT": 0.015,
+    "LOT_MIN": 0.01,
+    "LOT_MAX": 0.20,
+
+    "MAX_TRADES_DIA": 3,
+    "DRAWDOWN_MAXIMO": 0.20,
+
+    "HEARTBEAT_MINUTOS": 30,
+    "HORARIO_RESUMO": "20:00"
+  },
+
+  "ESTRATEGIA": {
+    "RR_TARGET": 1.8,
+    "TRAIL_MULT": 2.4,
+
+    "LOOKBACK_BOS": 10,
+    "LOOKBACK_FVG": 5,
+    "LOOKBACK_SWING": 8,
+
+    "ATR_Z_THRESHOLD": -0.10,
+    "DISPLACEMENT_THR": 0.65
+  },
+
+  "TELEGRAM": {
+    "TOKEN": "8444062485:AAHdNFqwDuB80l-yNm38wiIVTwfNTbDxRrg",
+    "CHAT_ID": "7938822478"
+  }
+}
