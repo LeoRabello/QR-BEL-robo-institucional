@@ -1,37 +1,56 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-env/
-venv/
-ENV/
-.venv/
+# ==============================
+# 🔒 Segurança / Credenciais
+# ==============================
+config.json
+*.env
+*.secret
 
-# Jupyter
-.ipynb_checkpoints/
+# ==============================
+# 🧠 Machine Learning / Modelos grandes
+# ==============================
+*.pkl
+*.joblib
+*.h5
+*.pt
+Machine_Learning/models/
+models/
+modelos/
 
-# Logs / dados grandes
+# ==============================
+# 🧾 Logs / Dados de operação
+# ==============================
 Logs/
+dados/
 resultados/
 dados_brutos/
 dados_processados/
+historicos/
 graficos/
-notebooks/.ipynb_checkpoints/
 
-# Configs / secrets
-config.json
-*.secret
-*.env
+# ==============================
+# 📓 Jupyter
+# ==============================
+.ipynb_checkpoints/
 
-# IDE / OS
-.vscode/
-.idea/
-*.swp
-.DS_Store
-Thumbs.db
+# ==============================
+# 🐍 Python cache
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Byte-compiled / distribution
+# ==============================
+# 📦 Build
+# ==============================
 build/
 dist/
 *.egg-info/
+
+# ==============================
+# 🖥 IDE / Sistema operacional
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
